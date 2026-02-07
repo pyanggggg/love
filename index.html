@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hello...</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Tahoma, Arial, sans-serif;
+  }
+
+  /* hide radios */
+  input { display: none; }
+
+  /* window */
+  .window {
+    width: 320px;
+    background: #c0c0c0;
+    border: 2px solid #000;
+    box-shadow: 2px 2px 0 #404040;
+    display: none;
+  }
+
+  /* title bar */
+  .title {
+    background: linear-gradient(to right, #000080, #1084d0);
+    color: white;
+    padding: 4px 6px;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .close {
+    background: #ff0000;
+    border: 1px solid #000;
+    width: 16px;
+    height: 16px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 12px;
+    line-height: 14px;
+  }
+
+  /* content */
+  .content {
+    display: flex;
+    gap: 12px;
+    padding: 18px;
+    color: black;
+    font-size: 14px;
+  }
+
+  .icon {
+    font-size: 28px;
+  }
+
+  /* buttons */
+  .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 18px 18px;
+  }
+
+
+
+  .btn {
+    background: #c0c0c0;
+    border: 2px outset #fff;
+    padding: 4px 16px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+
+  .btn1 {
+   
+    background: #c0c0c0;
+    border: 2px outset #fff;
+    padding: 4px 16px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+
+  .btn2 {
+    background: #c0c0c0;
+    border: 2px outset #fff;
+    padding: 4px 16px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+
+  .btn:active {
+    border: 2px inset #fff;
+  }
+
+  .btn1:active {
+    border: 2px inset #fff;
+  }
+  .btn2:active {
+    border: 2px inset #fff;
+  }
+
+  /* step control */
+  #s1:checked ~ .w1,
+  #s2:checked ~ .w2,
+  #s3:checked ~ .w3,
+  #s4:checked ~ .w4,
+  #s5:checked ~ .w5,
+  #s6:checked ~ .w6,
+  #s7:checked ~ .w7
+  {
+    display: block;
+  }
+</style>
+</head>
+<body>
+
+<!-- steps -->
+<input type="radio" name="step" id="s1" checked>
+<input type="radio" name="step" id="s2">
+<input type="radio" name="step" id="s3">
+<input type="radio" name="step" id="s4">
+<input type="radio" name="step" id="s5">
+<input type="radio" name="step" id="s6">
+<input type="radio" name="step" id="s7">
+
+<!-- WINDOW 1 -->
+<div class="window w1">
+  <div class="title">
+    <span>Hello...</span>
+    <div class="close">×</div>
+  </div>
+
+  <div class="content">
+    <div class="icon">ℹ️</div>
+    <div>I’ve kind of liked you for a long time now.</div>
+  </div>
+
+  <div class="buttons">
+    <label for="s2" class="btn">OK</label>
+  </div>
+</div>
+
+<!-- WINDOW 2 -->
+<div class="window w2">
+  <div class="title">
+    <span>Hello...</span>
+    <div class="close">×</div>
+  </div>
+
+  <div class="content">
+    <div class="icon">ℹ️</div>
+    <div>I didn’t say anything before <br>because I didn’t want to make things weird</div>
+  </div>
+
+  <div class="buttons">
+    <label for="s3" class="btn">OK</label>
+  </div>
+</div>
+
+<div class="window w3">
+  <div class="title">
+    <span>Hello...</span>
+    <div class="close">×</div>
+  </div>
+
+  <div class="content">
+    <div class="icon">ℹ️</div>
+    <div>But I realized I’d rather be honest than keep it to myself.</div>
+  </div>
+
+  <div class="buttons">
+    <label for="s4" class="btn">OK</label>
+  </div>
+</div>
+
+<div class="window w4">
+  <div class="title">
+    <span>Hello...</span>
+    <div class="close">×</div>
+  </div>
+
+  <div class="content">
+    <div class="icon">ℹ️</div>
+    <div>You mean more to me than you probably know</div>
+  </div>
+
+  <div class="buttons">
+    <label for="s5" class="btn">OK</label>
+  </div>
+</div>
+
+<div class="window w5">
+  <div class="title">
+    <span>Hello...</span>
+    <div class="close">×</div>
+  </div>
+
+  <div class="content">
+    <div class="icon">❤️</div>
+    <div>
+      Critical Question Detected:<br><br>
+      Will you be my Valentine?
+    </div>
+  </div>
+
+
+  <div class="buttons">
+    <label for="s6" class="btn1">Yes</label>
+    <label for="s7" class="btn2">No</label>
+  </div>
+</div>
+
+<div class="window w6">
+  <div class="title">
+    <span>Hello...</span>
+    <div class="close">×</div>
+  </div>
+
+  <div class="content">
+    <div class="icon">ℹ️</div>
+    <div>screenshot this and send it to me, thank you so much. see you soon!<br>❤️❤️❤️</div>
+  </div>
+
+  <div class="buttons">
+    <label for="s1" class="btn">OK</label>
+  </div>
+</div>
+
+<div class="window w7">
+  <div class="title">
+    <span>Hello...</span>
+    <div class="close">×</div>
+  </div>
+
+  <div class="content">
+    <div class="icon">ℹ️</div>
+    <div>Thank you for being honest.
+I understand and respect your answer.
+Wishing you all the best.<br>❤️❤️❤️</div>
+  </div>
+
+  <div class="buttons">
+    <label for="s1" class="btn">OK</label>
+  </div>
+</div>
+
+
+
+</body>
+</html>
